@@ -1,0 +1,80 @@
+2025/08/08-18:11:23.991 2e84 Reusing MANIFEST C:\Users\ElPepe\Desktop\A\BotForm\.wwebjs_auth\session-meu-bot\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/08-18:11:23.992 2e84 Recovering log #164
+2025/08/08-18:11:24.486 2e84 Reusing old log C:\Users\ElPepe\Desktop\A\BotForm\.wwebjs_auth\session-meu-bot\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000164.log 
+2025/08/08-18:11:26.108 3208 Level-0 table #174: started
+2025/08/08-18:11:26.166 3208 Level-0 table #174: 1088061 bytes OK
+2025/08/08-18:11:26.168 3208 Delete type=0 #164
+2025/08/08-18:11:26.169 3208 Manual compaction at level-0 from '\x00\x1d\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x1e\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/08/08-18:11:29.280 2e84 Compacting 1@1 + 6@2 files
+2025/08/08-18:11:29.502 2e84 Generated table #175@1: 48127 keys, 2209661 bytes
+2025/08/08-18:11:29.580 2e84 Generated table #176@1: 2368 keys, 2150307 bytes
+2025/08/08-18:11:29.686 2e84 Generated table #177@1: 11302 keys, 2177800 bytes
+2025/08/08-18:11:29.845 2e84 Generated table #178@1: 28265 keys, 2217793 bytes
+2025/08/08-18:11:30.043 2e84 Generated table #179@1: 92151 keys, 2239837 bytes
+2025/08/08-18:11:30.099 2e84 Generated table #180@1: 25408 keys, 531409 bytes
+2025/08/08-18:11:30.099 2e84 Compacted 1@1 + 6@2 files => 11526807 bytes
+2025/08/08-18:11:30.100 2e84 compacted to: files[ 0 0 6 0 0 0 0 ]
+2025/08/08-18:11:30.100 2e84 Delete type=2 #166
+2025/08/08-18:11:30.101 2e84 Delete type=2 #167
+2025/08/08-18:11:30.101 2e84 Delete type=2 #168
+2025/08/08-18:11:30.101 2e84 Delete type=2 #169
+2025/08/08-18:11:30.101 2e84 Delete type=2 #170
+2025/08/08-18:11:30.101 2e84 Delete type=2 #171
+2025/08/08-18:11:30.101 2e84 Delete type=2 #174
+2025/08/08-18:12:05.194 4178 Level-0 table #182: started
+2025/08/08-18:12:05.262 4178 Level-0 table #182: 1142661 bytes OK
+2025/08/08-18:12:05.263 4178 Delete type=0 #173
+2025/08/08-18:12:06.287 4178 Compacting 1@1 + 6@2 files
+2025/08/08-18:12:06.496 4178 Generated table #183@1: 49640 keys, 2211316 bytes
+2025/08/08-18:12:06.566 4178 Generated table #184@1: 2365 keys, 2151828 bytes
+2025/08/08-18:12:06.664 4178 Generated table #185@1: 11151 keys, 2177217 bytes
+2025/08/08-18:12:06.820 4178 Generated table #186@1: 28347 keys, 2216769 bytes
+2025/08/08-18:12:07.024 4178 Generated table #187@1: 87115 keys, 2233881 bytes
+2025/08/08-18:12:07.120 4178 Generated table #188@1: 43509 keys, 908872 bytes
+2025/08/08-18:12:07.120 4178 Compacted 1@1 + 6@2 files => 11899883 bytes
+2025/08/08-18:12:07.121 4178 compacted to: files[ 0 0 6 0 0 0 0 ]
+2025/08/08-18:12:07.121 4178 Delete type=2 #175
+2025/08/08-18:12:07.121 4178 Delete type=2 #176
+2025/08/08-18:12:07.121 4178 Delete type=2 #177
+2025/08/08-18:12:07.121 4178 Delete type=2 #178
+2025/08/08-18:12:07.121 4178 Delete type=2 #179
+2025/08/08-18:12:07.122 4178 Delete type=2 #180
+2025/08/08-18:12:07.122 4178 Delete type=2 #182
+2025/08/08-18:12:28.427 4178 Level-0 table #190: started
+2025/08/08-18:12:28.480 4178 Level-0 table #190: 991265 bytes OK
+2025/08/08-18:12:28.481 4178 Delete type=0 #181
+2025/08/08-18:12:29.465 5a4 Compacting 1@1 + 6@2 files
+2025/08/08-18:12:29.678 5a4 Generated table #191@1: 49746 keys, 2213086 bytes
+2025/08/08-18:12:29.751 5a4 Generated table #192@1: 2365 keys, 2151828 bytes
+2025/08/08-18:12:29.847 5a4 Generated table #193@1: 11151 keys, 2177217 bytes
+2025/08/08-18:12:29.986 5a4 Generated table #194@1: 28347 keys, 2216769 bytes
+2025/08/08-18:12:30.174 5a4 Generated table #195@1: 80889 keys, 2225293 bytes
+2025/08/08-18:12:30.345 5a4 Generated table #196@1: 65486 keys, 1376212 bytes
+2025/08/08-18:12:30.345 5a4 Compacted 1@1 + 6@2 files => 12360405 bytes
+2025/08/08-18:12:30.346 5a4 compacted to: files[ 0 0 6 0 0 0 0 ]
+2025/08/08-18:12:30.347 5a4 Delete type=2 #183
+2025/08/08-18:12:30.348 5a4 Delete type=2 #184
+2025/08/08-18:12:30.348 5a4 Delete type=2 #185
+2025/08/08-18:12:30.348 5a4 Delete type=2 #186
+2025/08/08-18:12:30.348 5a4 Delete type=2 #187
+2025/08/08-18:12:30.348 5a4 Delete type=2 #188
+2025/08/08-18:12:30.348 5a4 Delete type=2 #190
+2025/08/08-18:12:55.082 2e84 Level-0 table #198: started
+2025/08/08-18:12:55.141 2e84 Level-0 table #198: 1042365 bytes OK
+2025/08/08-18:12:55.143 2e84 Delete type=0 #189
+2025/08/08-18:12:55.165 4178 Compacting 1@1 + 6@2 files
+2025/08/08-18:12:55.358 4178 Generated table #199@1: 49923 keys, 2216759 bytes
+2025/08/08-18:12:55.433 4178 Generated table #200@1: 2364 keys, 2152202 bytes
+2025/08/08-18:12:55.529 4178 Generated table #201@1: 11076 keys, 2177690 bytes
+2025/08/08-18:12:55.683 4178 Generated table #202@1: 26365 keys, 2214772 bytes
+2025/08/08-18:12:55.866 4178 Generated table #203@1: 76700 keys, 2219240 bytes
+2025/08/08-18:12:56.044 4178 Generated table #204@1: 80599 keys, 1706038 bytes
+2025/08/08-18:12:56.044 4178 Compacted 1@1 + 6@2 files => 12686701 bytes
+2025/08/08-18:12:56.045 4178 compacted to: files[ 0 0 6 0 0 0 0 ]
+2025/08/08-18:12:56.047 4178 Delete type=2 #191
+2025/08/08-18:12:56.047 4178 Delete type=2 #192
+2025/08/08-18:12:56.047 4178 Delete type=2 #193
+2025/08/08-18:12:56.047 4178 Delete type=2 #194
+2025/08/08-18:12:56.047 4178 Delete type=2 #195
+2025/08/08-18:12:56.047 4178 Delete type=2 #196
+2025/08/08-18:12:56.047 4178 Delete type=2 #198
