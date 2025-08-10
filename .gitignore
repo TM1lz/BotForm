@@ -26,3 +26,5 @@ Thumbs.db
 
 # Misc
 *.log
+.wwebjs_auth
+.wwebjs_cache
