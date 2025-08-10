@@ -3,6 +3,10 @@ import { client, isReady } from "../config/whatsapp.js";
 
 const router = express.Router();
 
+router.get("/", (req, res) => {
+    res.send("API do BotForm");
+});
+
 router.post("/enviar-form", async (req, res) => {
     const { name, phone, email, message } = req.body;
 
