@@ -1,5 +1,3 @@
-2025/08/10-10:52:02.976 2ab8 Reusing MANIFEST C:\Users\ElPepe\Desktop\A\BotForm\.wwebjs_auth\session-meu-bot\Default\Local Storage\leveldb/MANIFEST-000001
-2025/08/10-10:52:02.977 2ab8 Recovering log #3
-2025/08/10-10:52:02.978 2ab8 Level-0 table #3: started
-2025/08/10-10:52:02.982 2ab8 Level-0 table #3: 16537 bytes OK
-2025/08/10-10:52:02.987 2ab8 Delete type=0 #3
+2025/08/10-14:03:13.315 1568 Reusing MANIFEST C:\Users\ElPepe\Desktop\A\BotForm\.wwebjs_auth\session-meu-bot\Default\Local Storage\leveldb/MANIFEST-000001
+2025/08/10-14:03:13.316 1568 Recovering log #4
+2025/08/10-14:03:13.318 1568 Reusing old log C:\Users\ElPepe\Desktop\A\BotForm\.wwebjs_auth\session-meu-bot\Default\Local Storage\leveldb/000004.log 
