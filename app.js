@@ -1,26 +1,22 @@
 import express from "express";
 import routes from "./router/forms.js";
 import dotenv from "dotenv";
-import cors from "cors"; // 👈 Importar CORS
+import cors from "cors";
+import serverless from "serverless-http";
 
 dotenv.config();
 
 const app = express();
 
-// Permite requisições do seu frontend (React)
 app.use(cors({
-  origin: "http://localhost:5173", // endereço do frontend
+  origin: "http://localhost:5173",
   methods: ["GET", "POST", "PUT", "DELETE"],
   allowedHeaders: ["Content-Type", "Authorization"]
 }));
 
-// Para receber JSON no body
 app.use(express.json());
-
-// Rotas
 app.use(routes);
 
-const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => {
-  console.log(`🚀 Servidor rodando na porta ${PORT}`);
-});
+// NÃO chame app.listen() aqui!
+
+export const handler = serverless(app);
