@@ -17,6 +17,5 @@ app.use(cors({
 app.use(express.json());
 app.use(routes);
 
-// NÃO chame app.listen() aqui!
 
 export const handler = serverless(app);
